@@ -55,7 +55,7 @@ public:
   bool     isConnected();
   void     reset();
 
-  bool     isHeated() { return (millis() - _startTime) > 120000UL; };
+  bool     isHeated() { return (::millis() - _startTime) > 120000UL; };
 
 
   //  CONFIGURATION
